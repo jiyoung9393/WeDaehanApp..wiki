@@ -1,1 +1,1 @@
-Welcome to the WeDaehanApp. wiki!
+* [Languages for AI](https://github.com/jiyoung9393/WeDaehanApp./wiki/Languages-for-AI)
