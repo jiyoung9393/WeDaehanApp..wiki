@@ -6,6 +6,7 @@ Python and Golang are the most popular programming languages for AI. As a compan
 Now, it’s time to see which language, Go or Python, is better specifically for AI programming.
 
 1. python
+
 1-1. python 장점
 
 1) Extensive set of libraries
@@ -16,6 +17,7 @@ The community and the ecosystem around Python are vibrant and active. According 
 
 3) Language accessibility
 Python is an accessible programming language, and it keeps gaining more ground. For businesses, accessibility means a vast market of Python experts. Besides, this language is widespread. Recently it’s been ranked by the Institute of Electronic and Electrical Engineers as the top programming language of 2018.
+
 
 1.2 파이썬의 단점
 However, while Python is sometimes referred to as the best programming language for AI, it has its disadvantages.
@@ -37,6 +39,7 @@ Even the most dedicated Python programmers find this point painful. The transiti
 One more challenge that adds developers confusion is packaging systems. Packaging systems in different versions are broken down in different ways which is hard to manage and document. In turn, different packaging systems may require installing multiple environments.
 
 2. Golang
+
 2-1. Goloang 장점
 
 1) Libraries written in Go comfortable for Go developers
@@ -52,6 +55,7 @@ Unlike Python, Golang scales and performs well within large-scale projects. Anot
 Most of Go’s algorithms stick to a minimalist approach. This allows developers to create very readable code after algorithm implementation. Yet, this minimalist approach can also be a weak point. For instance, when there’s a need for recursive algorithms, which can run slower due to the absence of tail-call optimization.
 
 2-2. Golang 단점
+
 1) Need for deep AI expertise
 Some Golang advantages for web development can play against it regarding AI programming. For instance, default multithreading is helpful for Golang web development. However, using multithreading for AI purpose requires seasoned Go developers with deep expertise in data science.
 
