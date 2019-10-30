@@ -39,7 +39,7 @@ From many projections, developers state that Python is not easy to maintain. How
 
 Another challenge with Python is its performance, specifically CPU and GPU processing. There are ways to get around this challenge, but they are mostly tweaks. What works for specific use cases often just can’t be applied for most common uses.
 
-4) Too many versions of Python available
+(4) Too many versions of Python available
 
 Even the most dedicated Python programmers find this point painful. The transition between versions and disconnection between Python 2 and Python 3 are just several issues. Also, simultaneously having several versions can require installing different environments. When you need them ready to work immediately, it can cause a mess and technical problems.
 
@@ -49,29 +49,29 @@ One more challenge that adds developers confusion is packaging systems. Packagin
 
 ### 2.1. Goloang 장점
 
-1) Libraries written in Go comfortable for Go developers
+(1) Libraries written in Go comfortable for Go developers
 
 Golang developers don’t need to call out to libraries written in other languages. Programming a purely Go solution means having fewer pieces from different languages. But the main advantage of having these libraries in Go isn’t deployment, but developer comfort.
 
-2) Covering vast AI purposes
+(2) Covering vast AI purposes
 
 The number of libraries Golang offers is small (but consistently growing) and addresses a wide range of purposes. Go libraries cover the need for data handling (GoLearn), binary classification problems (Hector), and passing data (Goml). Also, Golang has Theano, a library similar to Python’s TensorFlow. Theano provides Go developers with pieces of algorithms that can be reused.
 
-3) Good at scale and computations
+(3) Good at scale and computations
 
 Unlike Python, Golang scales and performs well within large-scale projects. Another reason to use Golang for AI programming is its speed, especially when it comes to the speed of math computations. To compare, Go copes with complex math problems up to 20-50 times faster than Python.
 
-4) Minimalism and good code readability
+(4) Minimalism and good code readability
 
 Most of Go’s algorithms stick to a minimalist approach. This allows developers to create very readable code after algorithm implementation. Yet, this minimalist approach can also be a weak point. For instance, when there’s a need for recursive algorithms, which can run slower due to the absence of tail-call optimization.
 
 ### 2.2. Golang 단점
 
-1) Need for deep AI expertise
+(1) Need for deep AI expertise
 
 Some Golang advantages for web development can play against it regarding AI programming. For instance, default multithreading is helpful for Golang web development. However, using multithreading for AI purpose requires seasoned Go developers with deep expertise in data science.
 
-2) Golang toolkit extension in progress
+(2) Golang toolkit extension in progress
 
 Of course, Go has its libraries for AI and is capable of covering the most essential purposes, yet the toolkit is not as extensive. Basically, it’s in the process of extension along with Golang community itself. So far, Golang developers have performed about 285k pull requests globally, according to GitHub.
 
