@@ -1,2 +1,2 @@
-[Stock market prediction system with modular neural networks](https://ieeexplore.ieee.org/abstract/document/5726498)
-[Deep learning for event-driven stock prediction](https://www.aaai.org/ocs/index.php/IJCAI/IJCAI15/paper/viewPaper/11031)
+* [Stock market prediction system with modular neural networks](https://ieeexplore.ieee.org/abstract/document/5726498)
+* [Deep learning for event-driven stock prediction](https://www.aaai.org/ocs/index.php/IJCAI/IJCAI15/paper/viewPaper/11031)
