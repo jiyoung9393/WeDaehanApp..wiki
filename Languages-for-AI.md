@@ -10,6 +10,7 @@ Now, it’s time to see which language, Go or Python, is better specifically for
 ### 1.1. python 장점
 
 1) Extensive set of libraries
+
 Python libraries help engineers build new algorithms (LightGBM), do model prediction (Eli5) and datasets processing (Keras), work with complex data (Scikit-Learn), and more. Not to mention Tensorflow, the most popular open source library used for many of Google’s machine learning applications.
 
 2) Well established community
