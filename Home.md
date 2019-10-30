@@ -1,2 +1,2 @@
 * [Languages for AI](https://github.com/jiyoung9393/WeDaehanApp./wiki/Languages-for-AI)
-* [papers for stock prediction](https://github.com/jiyoung9393/WeDaehanApp./wiki/papers-for-stock-prediction-algorithm)
+* [papers for stock prediction algorithm](https://github.com/jiyoung9393/WeDaehanApp./wiki/papers-for-stock-prediction-algorithm)
