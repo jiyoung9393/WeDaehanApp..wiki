@@ -7,7 +7,7 @@ Now, it’s time to see which language, Go or Python, is better specifically for
 
 ## 1. python
 
-### 1-1. python 장점
+### 1.1. python 장점
 
 1) Extensive set of libraries
 Python libraries help engineers build new algorithms (LightGBM), do model prediction (Eli5) and datasets processing (Keras), work with complex data (Scikit-Learn), and more. Not to mention Tensorflow, the most popular open source library used for many of Google’s machine learning applications.
@@ -40,7 +40,7 @@ One more challenge that adds developers confusion is packaging systems. Packagin
 
 ## 2. Golang
 
-### 2-1. Goloang 장점
+### 2.1. Goloang 장점
 
 1) Libraries written in Go comfortable for Go developers
 Golang developers don’t need to call out to libraries written in other languages. Programming a purely Go solution means having fewer pieces from different languages. But the main advantage of having these libraries in Go isn’t deployment, but developer comfort.
@@ -54,7 +54,7 @@ Unlike Python, Golang scales and performs well within large-scale projects. Anot
 4) Minimalism and good code readability
 Most of Go’s algorithms stick to a minimalist approach. This allows developers to create very readable code after algorithm implementation. Yet, this minimalist approach can also be a weak point. For instance, when there’s a need for recursive algorithms, which can run slower due to the absence of tail-call optimization.
 
-### 2-2. Golang 단점
+### 2.2. Golang 단점
 
 1) Need for deep AI expertise
 Some Golang advantages for web development can play against it regarding AI programming. For instance, default multithreading is helpful for Golang web development. However, using multithreading for AI purpose requires seasoned Go developers with deep expertise in data science.
