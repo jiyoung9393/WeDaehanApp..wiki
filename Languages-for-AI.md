@@ -67,7 +67,7 @@ Python keeps striking the list of the most demanded languages for AI programming
 
 
 
-#**python for AI**
+# **python for AI**
 
 단점: 파이썬에는 개발자를 미치도록 화나게 하는 면이 있지만(공백, 파이썬 2.x와 파이썬 3.x 사이의 극심한 분열, 각기 다른 면에서 부실한 5가지 패키징 시스템 등) AI 관련 작업을 한다면 어느 시점에는 분명 파이썬을 사용하게 된다.
 
