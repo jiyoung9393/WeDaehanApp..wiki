@@ -9,29 +9,28 @@ Now, it’s time to see which language, Go or Python, is better specifically for
 
 ### 1.1. python 장점
 
-1) Extensive set of libraries
-
+(1) Extensive set of libraries
 Python libraries help engineers build new algorithms (LightGBM), do model prediction (Eli5) and datasets processing (Keras), work with complex data (Scikit-Learn), and more. Not to mention Tensorflow, the most popular open source library used for many of Google’s machine learning applications.
 
-2) Well established community
+(2) Well established community
 The community and the ecosystem around Python are vibrant and active. According to GitHub annual statistics, last year the global Python community sent over 1 million of pull requests. Community contributes much into creating new libraries, updating documentation, and extending toolset.
 
-3) Language accessibility
+(3) Language accessibility
 Python is an accessible programming language, and it keeps gaining more ground. For businesses, accessibility means a vast market of Python experts. Besides, this language is widespread. Recently it’s been ranked by the Institute of Electronic and Electrical Engineers as the top programming language of 2018.
 
 
 ### 1.2 파이썬의 단점
 However, while Python is sometimes referred to as the best programming language for AI, it has its disadvantages.
 
-1) Bad for large-scale engineering
+(1) Bad for large-scale engineering
 When it comes to work involving a few hundred programmers, Python clearly losing to Golang scalability. It’s also challenging to use Python if you require a very ordered and disciplined way to do programming. The same is true when you are going to deploy very complex AI systems.
 
-2) Codebase may be difficult to maintain
+(2) Codebase may be difficult to maintain
 Python offers many libraries, supports multiple systems, and third-party integrations. But, such variety often plays against Python.
 
 From many projections, developers state that Python is not easy to maintain. How so? Python lacks several language features like static type system. Also, its syntax is confusing and goes against assumptions that other programming languages make. Plus, libraries related to different versions of Python often conflict with each other. Such conflicts cause problems with configuring specific cluster or even leads to a general stop of working code.
 
-3) Lack of performance and multicore processing
+(3) Lack of performance and multicore processing
 Another challenge with Python is its performance, specifically CPU and GPU processing. There are ways to get around this challenge, but they are mostly tweaks. What works for specific use cases often just can’t be applied for most common uses.
 
 4) Too many versions of Python available
